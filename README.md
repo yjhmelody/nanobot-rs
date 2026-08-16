@@ -1,3 +1,5 @@
+
+
 # nanobot
 
 [![CI](https://github.com/yjhmelody/nanobot-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/yjhmelody/nanobot-rs/actions/workflows/ci.yml)
@@ -49,7 +51,7 @@
 
 ### 1. 环境要求
 
-- Rust 1.95
+- Rust 1.93.1
 - `cargo`, `just`（可选）
 
 ### 2. 启动
